@@ -1,4 +1,4 @@
-package ComecancoComJava.aula05.Atividade;
+package ComecancoComJava.aula05.AtividadeAula05;
 
 // Atividade Proposta da Aula 05
 
